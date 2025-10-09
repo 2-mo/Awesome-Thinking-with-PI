@@ -75,6 +75,11 @@
 - **思考才能稳健**：跨模态/跨时间整合，假设比较与检验，风险下自适应调控，才能将嘈杂不全的感知转化为可靠决策。
 
 #### 视频异常检测的启示
+
+其实“思考”并不是只在异常场景里才需要，而是在异常问题上，它的必要性被放大：常态模式容易靠感知解决：正常行为/场景占据绝大多数，规律性强、数据量大，单靠感知模式匹配就能达到不错的效果。
+
+异常往往打破常规：它们可能表现为复杂的上下文依赖、模糊的语义混淆、长尾的稀疏分布，仅靠快速感知会出现偏差，而且异常涉及更大风险，一旦误判，可能带来严重后果，因此必须引入更慢、更稳健的“慢思考”决策机制。
+
 > 参见 [[LLM4VAD · Video Anomaly Detection]](https://github.com/2-mo/Awesome-Thinking-with-VAD)
 
 <a id="12-core-ideas-methods"></a>
@@ -992,6 +997,13 @@ https://github.com/HITsz-TMG/Awesome-Large-Multimodal-Reasoning-Models
 
 
 ![alt text](./assets/perception_reason_think_and_plan.png)
+
+
+
+Explain Before You Answer: A Survey on Compositional Visual Reasoning
+https://github.com/pokerme7777/Compositional-Visual-Reasoning-Survey
+https://arxiv.org/pdf/2508.17298
+
 
 ---
 
