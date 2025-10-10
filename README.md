@@ -74,7 +74,7 @@
 - **单次反应易偏差**：只依赖“快感知”容易被局部或错误线索牵引。
 - **思考才能稳健**：跨模态/跨时间整合，假设比较与检验，风险下自适应调控，才能将嘈杂不全的感知转化为可靠决策。
 
-#### 视频异常检测的启示
+#### 关于视频异常检测
 
 其实“思考”并不是只在异常场景里才需要，而是在异常问题上，它的必要性被放大：常态模式容易靠感知解决：正常行为/场景占据绝大多数，规律性强、数据量大，单靠感知模式匹配就能达到不错的效果。
 
@@ -720,6 +720,23 @@ Learning Active Perception via Self-Evolving Preference Optimization for GUI Gro
 **链接**：[https://github.com/wwfnb/Laser](https://github.com/wwfnb/Laser)
 
 [![WeChat](https://img.shields.io/badge/WeChat-Article-07C160?logo=wechat)](https://mp.weixin.qq.com/s/bnnH2Ke85x5sZo1opugayA)
+
+
+### 3.5 AI for Science
+
+InternAgent: When Agent Becomes the Scientist – Building
+Closed-Loop System from Hypothesis to Verification
+Shanghai Artificial Intelligence Laboratory
+
+> https://arxiv.org/abs/2505.16938
+> https://alpha-innovator.github.io/InternAgent-project-page/
+> https://github.com/Alpha-Innovator/InternAgent
+> https://huggingface.co/U4R/InternAgent
+
+> ![alt text](image.png)
+
+
+
 
 
 ## 4. 🦾 Thinking with Embodiment
