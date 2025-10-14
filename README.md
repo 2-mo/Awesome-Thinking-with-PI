@@ -1065,7 +1065,7 @@ https://arxiv.org/pdf/2510.05034
 https://github.com/yunlong10/Awesome-Video-LMM-Post-Training
 https://arxiv.org/pdf/2510.05034
 
-![alt text](image.png)
+![alt text](./assets/Video Understanding with Large Language Models.png)
 ---
 
 ## Contributing
