@@ -733,10 +733,13 @@ Shanghai Artificial Intelligence Laboratory
 > https://github.com/Alpha-Innovator/InternAgent
 > https://huggingface.co/U4R/InternAgent
 
-> ![alt text](image.png)
+> ![alt text](./assets/intern-agent.png)
 
 
-
+### 3.6 
+论文标题：Towards Agentic RAG with Deep Reasoning: ASurvey of RAG-Reasoning Systems in LLMs
+论文链接：https://arxiv.org/pdf/2507.09477
+项目地址：https://github.com/DavidZWZ/Awesome-RAG-Reasoning
 
 
 ## 4. 🦾 Thinking with Embodiment
@@ -858,6 +861,23 @@ AgentThink: A Unified Framework for Tool-Augmented Chain-of-Thought Reasoning in
 ![AgentThink](assets/agentthink-overview.png)
 小米团队
 
+### 4.3 Physical-based
+
+PhysVLM: Enabling Visual Language Models to Understand Robotic Physical
+Reachability (CVPR 2025)
+https://github.com/jetteezhou/PhysVLM
+
+LightPlanner: Unleashing the Reasoning Capabilities of Lightweight Large Language Models in Task Planning (IROS 2025 Oral)
+
+AVR: Active Visual Reasoning for Multimodal Large Language Models in Physical Environments (NeurIPS 2025)
+
+
+北京交通大学 & 中科院自动化所
+[Jinqiao Wang](https://scholar.google.com/citations?hl=en&user=7_BkyxEAAAAJ&view_op=list_works&sortby=pubdate) 王金桥
+
+https://jetteezhou.github.io/ 周伟杰
+
+
 
 
 ---
@@ -869,6 +889,14 @@ AgentThink: A Unified Framework for Tool-Augmented Chain-of-Thought Reasoning in
 
 
 ### 可能可以用的数据集
+
+
+SPACEVISTA: ALL-SCALE VISUAL SPATIALREASONING FROM mm TO km
+https://arxiv.org/pdf/2510.09606
+https://github.com/PeiwenSun2000/SpaceVista
+
+
+
 [![GitHub stars](https://img.shields.io/github/stars/InternRobotics/InstructVLA?style=social&label=InstructVLA&logo=github)](https://github.com/InternRobotics/InstructVLA) — 具身/机器人 VLA 指令数据集与工具链。
 
 | Dataset           | Abbr.            | Download Link                                                     |
@@ -1022,6 +1050,22 @@ https://github.com/pokerme7777/Compositional-Visual-Reasoning-Survey
 https://arxiv.org/pdf/2508.17298
 
 
+Reinforcement Learning in Vision: A Survey
+https://github.com/weijiawu/Awesome-Visual-Reinforcement-Learning
+https://arxiv.org/pdf/2508.08189
+
+
+
+Video Understanding with Large Language Models: A Survey
+罗杰波老师团队
+（TCSVT 版本）
+https://github.com/yunlong10/Awesome-LLMs-for-Video-Understanding
+https://arxiv.org/pdf/2510.05034
+
+https://github.com/yunlong10/Awesome-Video-LMM-Post-Training
+https://arxiv.org/pdf/2510.05034
+
+![alt text](image.png)
 ---
 
 ## Contributing
