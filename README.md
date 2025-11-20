@@ -756,6 +756,13 @@ Shanghai Artificial Intelligence Laboratory
 <a id="41-vision-language-action"></a>
 ### 4.1 Vision-Language-Action Models (VLA is All You Need)
 
+
+ThinkAct: Vision-Language-Action Reasoning via Reinforced Visual Latent Planning (NeurIPS 2025)
+https://jasper0314-huang.github.io/thinkact-vla/
+https://arxiv.org/pdf/2507.16815
+
+
+
 **Magma: A Foundation Model for Multimodal AI Agents (CVPR 2025)**
 [![arXiv](https://img.shields.io/badge/arXiv-2502.13130-b31b1b?logo=arxiv)](https://www.arxiv.org/pdf/2502.13130)
 [![Project](https://img.shields.io/badge/Project-blue?logo=safari)](https://microsoft.github.io/Magma/)
@@ -878,7 +885,14 @@ AVR: Active Visual Reasoning for Multimodal Large Language Models in Physical En
 https://jetteezhou.github.io/ 周伟杰
 
 
+### 4.3 Active Perception
 
+Vision in Action: Learning Active Perception from
+Human Demonstrations
+
+https://arxiv.org/pdf/2506.15666
+
+https://vision-in-action.github.io/
 
 ---
 
@@ -1001,6 +1015,17 @@ https://docs.unsloth.ai/new/vision-reinforcement-learning-vlm-rl
 
 <a id="61-survey-articles"></a>
 ### 6.1 Survey Articles
+
+A Survey on Agentic Multimodal Large Language Models
+https://arxiv.org/abs/2510.10991
+https://github.com/HJYao00/Awesome-Agentic-MLLMs
+陶大程老师团队
+
+
+How Far are VLMs from Visual Spatial Intelligence? A Benchmark-Driven Perspective
+上海交通大学&腾讯
+https://arxiv.org/abs/2509.18905
+
 
 **[Survey] Thinking with Images: Next Frontier in Multimodal AI** — 系统梳理“图像即思维”范式，讨论多模态推理中的表示、规划与评测挑战。
 [![arXiv](https://img.shields.io/badge/arXiv-2506.23918-b31b1b?logo=arxiv)](https://arxiv.org/abs/2506.23918)
