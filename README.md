@@ -840,9 +840,24 @@ Think Small, Act Big: Primitive Prompt Learning for Lifelong Robot Manipulation
 
 
 ---
+```
+```
+
+
+### 4.2 Agentic VLA
+
+> HERE
+
+
+
+
+
+```
+```
+---
 
 <a id="42-embodied-navigation"></a>
-### 4.2 Embodied Navigation
+### 4.x Embodied Navigation
 OpenFly: A Versatile Toolchain and Large-scale Benchmark for Aerial Vision-Language Navigation
 
 [![Project](https://img.shields.io/badge/Project-blue?logo=safari)](https://shailab-ipec.github.io/openfly/)
