@@ -757,7 +757,7 @@ Shanghai Artificial Intelligence Laboratory
 ### 4.1 Vision-Language-Action Models (VLA is All You Need)
 
 
-ThinkAct: Vision-Language-Action Reasoning via Reinforced Visual Latent Planning (NeurIPS 2025)
+**ThinkAct: Vision-Language-Action Reasoning via Reinforced Visual Latent Planning (NeurIPS 2025)**
 https://jasper0314-huang.github.io/thinkact-vla/
 https://arxiv.org/pdf/2507.16815
 
@@ -774,7 +774,7 @@ Microsoft Research 高剑峰团队
 ![Magma overview](./assets/magma-overview.png)
 
 ---
-OmniActor: A Generalist GUI and Embodied Agent for 2D&3D Worlds
+**OmniActor: A Generalist GUI and Embodied Agent for 2D&3D Worlds**
 https://arxiv.org/abs/2509.02322
 
 ---
@@ -792,7 +792,7 @@ https://arxiv.org/abs/2509.02322
 
 ![Embodied-Reasoner](assets/robopoint.png)
 
-From Seeing to Doing: Bridging Reasoning and Decision for Robotic Manipulation
+**From Seeing to Doing: Bridging Reasoning and Decision for Robotic Manipulation**
 
 [![Project](https://img.shields.io/badge/Project-blue?logo=safari)](https://embodied-fsd.github.io/)
 [![GitHub stars](https://img.shields.io/github/stars/pickxiguapi/Embodied-FSD?style=social&label=GitHub&logo=github)](https://github.com/pickxiguapi/Embodied-FSD)
@@ -801,7 +801,7 @@ From Seeing to Doing: Bridging Reasoning and Decision for Robotic Manipulation
 
 ![Embodied-Reasoner](assets/fsd.png)
 
-Embodied-R1: Reinforced Embodied Reasoning for General Robotic Manipulation
+**Embodied-R1: Reinforced Embodied Reasoning for General Robotic Manipulation**
 
 [![Project](https://img.shields.io/badge/Project-blue?logo=safari)](https://embodied-r1.github.io/)
 [![GitHub stars](https://img.shields.io/github/stars/pickxiguapi/Embodied-R1?style=social&label=GitHub&logo=github)](https://github.com/pickxiguapi/Embodied-R1)
@@ -810,7 +810,7 @@ Embodied-R1: Reinforced Embodied Reasoning for General Robotic Manipulation
 
 ![Embodied-Reasoner](assets/embodied-r1.png)
 
-Embodied-Reasoner: Synergizing Visual Search, Reasoning, and Action for Embodied Interactive Tasks
+**Embodied-Reasoner: Synergizing Visual Search, Reasoning, and Action for Embodied Interactive Tasks**
 
 [![arXiv](https://img.shields.io/badge/arXiv-2503.21696-b31b1b?logo=arxiv)](https://arxiv.org/pdf/2503.21696v1)
 [![Project](https://img.shields.io/badge/Project-blue?logo=safari)](https://embodied-reasoner.github.io/)
@@ -821,7 +821,7 @@ Embodied-Reasoner: Synergizing Visual Search, Reasoning, and Action for Embodied
 
 ---
 
-Reason-RFT: Reinforcement Fine-Tuning for Visual Reasoning
+**Reason-RFT: Reinforcement Fine-Tuning for Visual Reasoning**
 
 [![arXiv](https://img.shields.io/badge/arXiv-2503.20752-b31b1b?logo=arxiv)](https://arxiv.org/abs/2503.20752)
 [![Project](https://img.shields.io/badge/Project-blue?logo=safari)](https://tanhuajie.github.io/ReasonRFT/)
@@ -831,7 +831,7 @@ Reason-RFT: Reinforcement Fine-Tuning for Visual Reasoning
 
 ---
 
-Think Small, Act Big: Primitive Prompt Learning for Lifelong Robot Manipulation
+**Think Small, Act Big: Primitive Prompt Learning for Lifelong Robot Manipulation**
 
 [![CVPR 2025](https://img.shields.io/badge/CVPR-2025-blue)](https://openaccess.thecvf.com/content/CVPR2025/papers/Yao_Think_Small_Act_Big_Primitive_Prompt_Learning_for_Lifelong_Robot_CVPR_2025_paper.pdf)
 
@@ -848,9 +848,63 @@ Think Small, Act Big: Primitive Prompt Learning for Lifelong Robot Manipulation
 
 > HERE
 
+**ReplanVLM: Replanning Robotic Tasks with Visual Language Models**
+
+[![RAL](https://img.shields.io/badge/RAL-2025-blue)](https://ieeexplore.ieee.org/abstract/document/10700686)
+[![arXiv](https://img.shields.io/badge/arXiv-2411.17636-b31b1b?logo=arxiv)](https://arxiv.org/abs/2411.17636)
+[![Project](https://img.shields.io/badge/Project-blue?logo=safari)](https://malmm1.github.io/)
+[![Email](https://img.shields.io/badge/Contact-yuanyf%40tju.edu.cn-informational?logo=gmail)](guoniu_zhu@fudan.edu.cn)
+
+
+![ReplanVLM](assets/replanvlm.png)
+
+
+**MALMM: Multi-Agent Large Language Models for Zero-Shot Robotic Manipulation**
+
+[![IROS](https://img.shields.io/badge/IROS-2025-blue)](https://ieeexplore.ieee.org/abstract/document/11247340)
+[![arXiv](https://img.shields.io/badge/arXiv-2407.21762-b31b1b?logo=arxiv)](https://arxiv.org/abs/2407.21762)
+[![Project](https://img.shields.io/badge/Project-blue?logo=safari)](https://malmm1.github.io/)
+[![GitHub stars](https://img.shields.io/github/stars/malmm1/MALMM?style=social&label=GitHub&logo=github)](https://github.com/malmm1/MALMM)
 
 
 
+![MALMM](assets/malmm.png)
+
+
+**Agentic Robot: A Brain-Inspired Framework for Vision-Language-Action Models in Embodied Agents**
+
+[![arXiv](https://img.shields.io/badge/arXiv-2505.23450-b31b1b?logo=arxiv)](https://arxiv.org/abs/2505.23450)
+[![Project](https://img.shields.io/badge/Project-blue?logo=safari)](https://agentic-robot.github.io/)
+[![GitHub stars](https://img.shields.io/github/stars/Agentic-Robot/agentic-robot?style=social&label=GitHub&logo=github)](https://github.com/Agentic-Robot/agentic-robot)
+[![Email](https://img.shields.io/badge/Contact-yuanyf%40tju.edu.cn-informational?logo=gmail)](chenhc@jlu.edu.cn)
+
+
+![Agentic Robot](assets/agentic-robot.png)
+
+
+**RoboMemory: A Brain-inspired Multi-memory Agentic Framework for Lifelong Learning in Physical Embodied Systems**
+
+[![NeurIPS](https://img.shields.io/badge/NeurIPS-2025-blue)](https://openreview.net/forum?id=HHGzG1Choi)
+[![Project](https://img.shields.io/badge/Project-blue?logo=safari)](https://sp4595.github.io/robomemory/)
+[![Email](https://img.shields.io/badge/Contact-yuanyf%40tju.edu.cn-informational?logo=gmail)](hanyatong@cuhk.edu.cn)
+
+
+![RoboMemory](assets/robomemory1.png)
+![RoboMemory2](assets/robomemory2.png)
+
+
+
+**MEMORYVLA: PERCEPTUAL-COGNITIVE MEMORY IN VISION-LANGUAGE-ACTION MODELS FOR ROBOTIC MANIPULATION**
+
+[![ICLR](https://img.shields.io/badge/ICLR-2026-blue)]
+[![arXiv](https://img.shields.io/badge/arXiv-2508.19236-b31b1b?logo=arxiv)](https://arxiv.org/abs/2508.19236)
+[![Project](https://img.shields.io/badge/Project-blue?logo=safari)](https://shihao1895.github.io/MemoryVLA/)
+[![GitHub stars](https://img.shields.io/github/stars/shihao1895/MemoryVLA?style=social&label=GitHub&logo=github)](https://github.com/shihao1895/MemoryVLA)
+[![Email](https://img.shields.io/badge/Contact-yuanyf%40tju.edu.cn-informational?logo=gmail)](shi-h23@mails.tsinghua.edu.cn)
+
+
+![MemoryVLA](assets/memoryvla1.png)
+![MemoryVLA](assets/memoryvla2.png)
 
 ```
 ```
