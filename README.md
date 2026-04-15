@@ -850,7 +850,7 @@ https://arxiv.org/abs/2509.02322
 
 **ReplanVLM: Replanning Robotic Tasks with Visual Language Models**
 
-[![RAL](https://img.shields.io/badge/RAL-2025-blue)](https://ieeexplore.ieee.org/abstract/document/10700686)
+[![RAL](https://img.shields.io/badge/RAL-2024-blue)](https://ieeexplore.ieee.org/abstract/document/10700686)
 [![arXiv](https://img.shields.io/badge/arXiv-2411.17636-b31b1b?logo=arxiv)](https://arxiv.org/abs/2411.17636)
 [![Project](https://img.shields.io/badge/Project-blue?logo=safari)](https://malmm1.github.io/)
 [![Email](https://img.shields.io/badge/Contact-yuanyf%40tju.edu.cn-informational?logo=gmail)](guoniu_zhu@fudan.edu.cn)
