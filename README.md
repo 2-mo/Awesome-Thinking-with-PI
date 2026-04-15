@@ -896,7 +896,7 @@ https://arxiv.org/abs/2509.02322
 
 **MEMORYVLA: PERCEPTUAL-COGNITIVE MEMORY IN VISION-LANGUAGE-ACTION MODELS FOR ROBOTIC MANIPULATION**
 
-[![ICLR](https://img.shields.io/badge/ICLR-2026-blue)]
+![ICLR](https://img.shields.io/badge/ICLR-2026-blue)
 [![arXiv](https://img.shields.io/badge/arXiv-2508.19236-b31b1b?logo=arxiv)](https://arxiv.org/abs/2508.19236)
 [![Project](https://img.shields.io/badge/Project-blue?logo=safari)](https://shihao1895.github.io/MemoryVLA/)
 [![GitHub stars](https://img.shields.io/github/stars/shihao1895/MemoryVLA?style=social&label=GitHub&logo=github)](https://github.com/shihao1895/MemoryVLA)
@@ -904,7 +904,37 @@ https://arxiv.org/abs/2509.02322
 
 
 ![MemoryVLA](assets/memoryvla1.png)
-![MemoryVLA](assets/memoryvla2.png)
+![MemoryVLA2](assets/memoryvla2.png)
+
+
+**ExploreVLM: Closed-Loop Robot Exploration Task Planning with Vision-Language Models**
+
+[![arXiv](https://img.shields.io/badge/arXiv-2508.11918-b31b1b?logo=arxiv)](https://arxiv.org/abs/2508.11918)
+
+
+![ExploreVLM](assets/explorevlm.png)
+
+
+**ManiAgent: An Agentic Framework for General Robotic Manipulation**
+
+[![arXiv](https://img.shields.io/badge/arXiv-2510.11660-b31b1b?logo=arxiv)](https://arxiv.org/abs/2510.11660)
+[![Project](https://img.shields.io/badge/Project-blue?logo=safari)](https://yi-yang929.github.io/ManiAgent/)
+[![GitHub stars](https://img.shields.io/github/stars/yi-yang929/mani-agent?style=social&label=GitHub&logo=github)](https://github.com/yi-yang929/mani-agent)
+
+
+![ManiAgent](assets/maniagent1,png)
+![ManiAgent2](assets/maniagent2.png)
+
+
+**VLA2: Empowering Vision-Language-Action Models with an Agentic Framework for Unseen Concept Manipulation**
+
+[![arXiv](https://img.shields.io/badge/arXiv-2510.14902-b31b1b?logo=arxiv)](https://arxiv.org/abs/2510.14902)
+[![Project](https://img.shields.io/badge/Project-blue?logo=safari)](https://vla-2.github.io/)
+[![GitHub stars](https://img.shields.io/github/stars/OpenHelix-Team/VLA-2?style=social&label=GitHub&logo=github)](https://github.com/OpenHelix-Team/VLA-2)
+
+
+![VLA-2](assets/vla2,png)
+
 
 ```
 ```
