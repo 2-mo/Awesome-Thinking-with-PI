@@ -922,7 +922,7 @@ https://arxiv.org/abs/2509.02322
 [![GitHub stars](https://img.shields.io/github/stars/yi-yang929/mani-agent?style=social&label=GitHub&logo=github)](https://github.com/yi-yang929/mani-agent)
 
 
-![ManiAgent](assets/maniagent1,png)
+![ManiAgent](assets/maniagent1.png)
 ![ManiAgent2](assets/maniagent2.png)
 
 
@@ -933,7 +933,7 @@ https://arxiv.org/abs/2509.02322
 [![GitHub stars](https://img.shields.io/github/stars/OpenHelix-Team/VLA-2?style=social&label=GitHub&logo=github)](https://github.com/OpenHelix-Team/VLA-2)
 
 
-![VLA-2](assets/vla2,png)
+![VLA-2](assets/vla2.png)
 
 
 ```
