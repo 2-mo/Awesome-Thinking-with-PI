@@ -642,6 +642,11 @@ Stage1: Tool-Driven Visual Exploration
 -> Stage3: Intrinsic Visual Imagination
 </summary>
 
+**Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model**
+[Project](https://neuroailab.github.io/psi-website/blog/psi-0-6.html) [arXiv](https://arxiv.org/abs/2610.32177) [GitHub](https://github.com/neuroailab/psi-0.6)
+
+> Highlight: The model learns when to generate depth, optical flow, camera pose or imagined views to answer spatial questions about images and video.
+
 **Visual Planning: Let's Think Only with Images**
 [![arXiv](https://img.shields.io/badge/arXiv-2505.11409-b31b1b?logo=arxiv)](https://arxiv.org/pdf/2505.11409)   [![GitHub stars](https://img.shields.io/github/stars/yix8/VisualPlanning?style=social&label=GitHub&logo=github)](https://github.com/yix8/VisualPlanning)
 
